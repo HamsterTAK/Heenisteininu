@@ -305,5 +305,44 @@ Stand: 27.10.2026, 18:21:26 (Stephanie)]]></description>
       </Style>
       <Point><coordinates>121.534882,25.002011,0</coordinates></Point>
     </Placemark>
+    <Placemark>
+      <name><![CDATA[Objectives]]></name>
+      <description><![CDATA[[Einsatz: IlhaHeenmosa]
+[Kategorie: 📜 Lagebrett / Einsatzbefehl]
+PRIMARY Objectives
+
+✅1. Sabotage north AA Sites at the radio Tower
+✅2. Eliminate the PMC in the village area
+❌3. Verify the contents of the two warehouses in the compound
+⬜4. Sabotage South AA site ath the bridge checkpoint
+⬜5. Exfil via helipad in the south
+
+Secondary Objectives
+
+1. Gather intel in the suspected command outpost
+--
+--
+--
+
+
+Koord.: 51R UH 51974 65796 (25.00043, 121.53319)
+Stand: 9.12.2026, 23:28:17 (Neoyang)]]></description>
+      <styleUrl>#style_briefing</styleUrl>
+      <Style>
+        <IconStyle>
+          <color>ffffffff</color>
+          <scale>1.1</scale>
+          <Icon>
+            <href>https://HamsterTAK.github.io/Heenisteininu/pin_briefing_v2.png</href>
+          </Icon>
+          <hotSpot x="0.5" y="0.28" xunits="fraction" yunits="fraction"/>
+        </IconStyle>
+        <LabelStyle>
+          <color>ffffffff</color>
+          <scale>1.0</scale>
+        </LabelStyle>
+      </Style>
+      <Point><coordinates>121.533186,25.000431,0</coordinates></Point>
+    </Placemark>
   </Document>
 </kml>
