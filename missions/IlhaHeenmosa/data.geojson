@@ -27,15 +27,15 @@
         "category": "briefing",
         "desc": "PRIMARY Objectives\n\n✅1. Sabotage north AA Sites at the radio Tower\n✅2. Eliminate the PMC in the village area\n❌3. Verify the contents of the two warehouses in the compound\n⬜4. Sabotage South AA site ath the bridge checkpoint\n⬜5. Exfil via helipad in the south\n\nSecondary Objectives\n\n1. Gather intel in the suspected command outpost\n--\n--\n--\n\n",
         "stream": "",
-        "coord": "51R UH 51974 65796 (25.00043, 121.53319)",
+        "coord": "51R UH 51630 65783 (25.00028, 121.52977)",
         "time": "9.12.2026, 23:28:17 (Neoyang)",
         "updatedBy": "Neoyang"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          121.533186,
-          25.000431
+          121.529775,
+          25.000276
         ]
       }
     }
