@@ -309,7 +309,10 @@ Stand: 27.10.2026, 18:21:26 (Stephanie)]]></description>
       <name><![CDATA[Objectives]]></name>
       <description><![CDATA[[Einsatz: IlhaHeenmosa]
 [Kategorie: 📜 Lagebrett / Einsatzbefehl]
-PRIMARY Objectives
+--
+--
+--
+🔵PRIMARY Objectives
 
 ✅1. Sabotage north AA Sites at the radio Tower
 ✅2. Eliminate the PMC in the village area
@@ -317,16 +320,16 @@ PRIMARY Objectives
 ⬜4. Sabotage South AA site ath the bridge checkpoint
 ⬜5. Exfil via helipad in the south
 
-Secondary Objectives
+🔵Secondary Objectives
 
-1. Gather intel in the suspected command outpost
+⬜1. Gather intel in the suspected command outpost
 --
 --
 --
 
 
-Koord.: 51R UH 51630 65783 (25.00028, 121.52977)
-Stand: 9.12.2026, 23:28:17 (Neoyang)]]></description>
+Koord.: 51R UH 51630 65783 (25.00028, 121.52978)
+Stand: 10.12.2026, 05:12:04 (Neoyang)]]></description>
       <styleUrl>#style_briefing</styleUrl>
       <Style>
         <IconStyle>
